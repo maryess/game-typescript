@@ -1,10 +1,11 @@
 export interface Topic {
   id?: string;
   name?: string;
-  description?: string;
-  imageSrc?: string;
-  presentation: string;
-  tests?: unknown;
-  reading?: string;
-  vocabulary?: string;
+  english_name?: string;
+  number?: number;
+  video?: string;
+  presentation?: string;
+  advices?: string[];
+  reading?: string[];
+  words?: string;
 }
