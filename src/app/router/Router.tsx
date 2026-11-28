@@ -1,14 +1,21 @@
+import { Admin } from "@/pages/Admin";
+import { Details } from "@/pages/Details";
+import { MainPage } from "@/pages/Main";
 import { Route, Routes } from "react-router";
-import App from "../App";
-// import { MainPage } from "../../pages/Main";
-// import { GameContainer } from "../../pages/Game";
 
 const currentRoutes = [
   {
     path: "/",
-    element: <App />,
+    element: <MainPage />,
   },
-
+  {
+    path: "/details",
+    element: <Details />,
+  },
+  {
+    path: "/admin",
+    element: <Admin />,
+  },
 ];
 
 export const Router = () => {

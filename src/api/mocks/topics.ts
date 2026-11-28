@@ -1,4 +1,4 @@
-import type { Topic } from "../../entities/topic/types";
+import type { Topic } from "@/entities/topic/model/types";
 
 export const topics: Topic[] = [
   {
